@@ -1,0 +1,591 @@
+{
+ "root": "react-native/google-adk",
+ "savedAt": "2026-12-02",
+ "pages": [
+  {
+   "url": "/react-native/google-adk",
+   "name": "Quickstart",
+   "group": []
+  },
+  {
+   "url": "/react-native/google-adk/build-with-agents",
+   "name": "Build with agents",
+   "group": []
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/overview",
+   "name": "Intelligence",
+   "group": []
+  },
+  {
+   "url": "/react-native/google-adk/prebuilt-components",
+   "name": "Prebuilt Components",
+   "group": [
+    "Basics",
+    "Chat"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/custom-look-and-feel/markdown",
+   "name": "Markdown Rendering",
+   "group": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/custom-look-and-feel/headless-ui",
+   "name": "Headless UI",
+   "group": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": [
+    "Basics",
+    "Chat"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/frontend-tools",
+   "name": "Frontend Tools",
+   "group": [
+    "Basics"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/generative-ui",
+   "name": "Overview",
+   "group": [
+    "Generative UI"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": [
+    "Generative UI",
+    "Controlled"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": [
+    "Generative UI",
+    "Controlled"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/generative-ui/state-rendering",
+   "name": "State Rendering",
+   "group": [
+    "Generative UI",
+    "Controlled"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/shared-state",
+   "name": "Shared State",
+   "group": [
+    "Interactivity",
+    "Shared state"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/shared-state/rendering-in-app",
+   "name": "Render agent state in your app",
+   "group": [
+    "Interactivity",
+    "Shared state"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/shared-state/streaming",
+   "name": "State Streaming",
+   "group": [
+    "Interactivity",
+    "Shared state"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/shared-state/agent-readonly",
+   "name": "Agent Read-Only Context",
+   "group": [
+    "Interactivity",
+    "Shared state"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/human-in-the-loop",
+   "name": "HITL Overview",
+   "group": [
+    "Interactivity",
+    "Human-in-the-loop"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/human-in-the-loop/useInterrupt",
+   "name": "Pausing the Agent for Input",
+   "group": [
+    "Interactivity",
+    "Human-in-the-loop"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/human-in-the-loop/governed-actions",
+   "name": "Governed Action Approval UI",
+   "group": [
+    "Interactivity",
+    "Human-in-the-loop"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/webmcp",
+   "name": "WebMCP",
+   "group": [
+    "Interactivity"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/agent-app-context",
+   "name": "Readables",
+   "group": [
+    "Agent capabilities",
+    "Agent Development Kit (ADK)"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/deploy-langsmith",
+   "name": "LangSmith Platform",
+   "group": [
+    "Agent capabilities",
+    "Agent Development Kit (ADK)"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/threads-import",
+   "name": "Add to Existing Threads",
+   "group": [
+    "Agent capabilities",
+    "Agent Development Kit (ADK)",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/multi-agent/subagents",
+   "name": "Sub-agents",
+   "group": [
+    "Agent capabilities"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/quickstart",
+   "name": "Quickstart",
+   "group": [
+    "Intelligence",
+    "Get started"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/intelligence-platform",
+   "name": "Architecture",
+   "group": [
+    "Intelligence",
+    "Get started"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/plans",
+   "name": "Plans",
+   "group": [
+    "Intelligence",
+    "Get started"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/AG-UI-Streams",
+   "name": "Overview",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/bring-your-own-thread-system",
+   "name": "Bring your own thread system",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/server-side-runs",
+   "name": "Server-side runs",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/threads-explained",
+   "name": "Streams & Framework Threads",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/learning",
+   "name": "Overview",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Automatic Learning"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/learned-skills",
+   "name": "Skill delivery",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Automatic Learning"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/memories",
+   "name": "User Memories",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/trajectories",
+   "name": "Overview",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Trajectories"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/captured-data",
+   "name": "Captured data",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Trajectories"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/trajectories-reference",
+   "name": "API reference",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Trajectories"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/standalone-collector",
+   "name": "Standalone collector",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/analytics",
+   "name": "Product Analytics",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/channels",
+   "name": "Channels",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/managed-intelligence-platform",
+   "name": "Cloud-hosted",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/self-hosting",
+   "name": "Self-hosted",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/self-hosting-ecs",
+   "name": "AWS ECS/Fargate",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/self-hosting-local",
+   "name": "Local evaluation",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/backend/copilot-runtime",
+   "name": "Copilot Runtime",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/backend/runtime-endpoints",
+   "name": "Runtime HTTP endpoints",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/backend/custom-agent",
+   "name": "Use any model router",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/backend/custom-ag-ui-agent",
+   "name": "Write your own AG-UI agent",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/backend/agent-runner",
+   "name": "AgentRunner and persistence",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/backend/message-history",
+   "name": "Message history",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/backend/self-managed-agents",
+   "name": "Self-managed agents",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/backend/ag-ui",
+   "name": "Connect AG-UI agents",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/runtime-server-adapter",
+   "name": "Deploy to any runtime",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/deploy/agentcore",
+   "name": "AWS AgentCore",
+   "group": [
+    "Backend",
+    "Deployment"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/deploy/aws-lambda",
+   "name": "AWS Lambda",
+   "group": [
+    "Backend",
+    "Deployment"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/deploy/langsmith",
+   "name": "LangSmith Platform",
+   "group": [
+    "Backend",
+    "Deployment"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/inspector",
+   "name": "Inspector",
+   "group": [
+    "Backend",
+    "Debugging"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/vs-code-extension",
+   "name": "VS Code Extension",
+   "group": [
+    "Backend",
+    "Debugging"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/concepts/architecture",
+   "name": "Architecture",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/concepts/generative-ui-overview",
+   "name": "Generative UI",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/concepts/oss-vs-enterprise",
+   "name": "Open source vs Intelligence",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/agentic-protocols",
+   "name": "Agentic Protocols",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/agentic-protocols/ag-ui",
+   "name": "AG-UI",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/agentic-protocols/ag-ui-middleware",
+   "name": "AG-UI Middleware",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/agentic-protocols/mcp",
+   "name": "MCP",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/agentic-protocols/a2a",
+   "name": "A2A",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/contributing/code-contributions",
+   "name": "Code Contributions",
+   "group": [
+    "Other",
+    "Contributing"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/contributing/docs-contributions",
+   "name": "Documentation Contributions",
+   "group": [
+    "Other",
+    "Contributing"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/troubleshooting/common-issues",
+   "name": "Common Copilot Issues",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/troubleshooting/debug-mode",
+   "name": "Debug Mode",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/troubleshooting/event-inspector",
+   "name": "AG-UI Event Inspector",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/telemetry",
+   "name": "Open-source telemetry",
+   "group": [
+    "Other"
+   ]
+  },
+  {
+   "url": "/react-native/google-adk/community-frameworks",
+   "name": "Community frameworks",
+   "group": [
+    "Other"
+   ]
+  }
+ ]
+}

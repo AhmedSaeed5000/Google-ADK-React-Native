@@ -1,0 +1,41 @@
+# secrets
+.env
+.env.*
+!.env.example
+# deps / builds
+node_modules/
+.langgraph_api/
+dist/
+# recordings and scratch (clips live in CI artifacts and 3-output/<date>/deliver/, not git)
+*.webm
+*.mp4
+autorecorder/videos/
+clips-staging/
+staging/
+logs/
+*.log
+ci-artifacts/
+# recorder / pipeline run output
+runs/
+# never commit keys (QA-RULES §10)
+*.env
+*.env.txt
+
+# generated after install by autorecorder/scripts/write-versions.mjs
+.venv/
+logs/
+__pycache__/
+*.pyc
+# React Native build output
+MyCopilotApp/android/app/build/
+MyCopilotApp/android/build/
+MyCopilotApp/android/.gradle/
+MyCopilotApp/android/app/.cxx/
+MyCopilotApp/.worklets/
+MyCopilotApp/node_modules/react-native-worklets/.worklets/
+apk/
+MyCopilotApp/VERSIONS.md
+MyCopilotApp/ios/build/
+MyCopilotApp/ios/Pods/
+videos/
+out/

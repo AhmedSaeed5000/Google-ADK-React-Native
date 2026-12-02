@@ -1,0 +1,26 @@
+// WebMCP, "WebMCP only, with no agent" (https://docs.copilotkit.ai/react-native/google-adk/webmcp), verbatim.
+// The page says "React Native does not expose document.modelContext, so WebMCP registration is a no-op
+// there" (FINDINGS.md #5). `searchOrders` is never defined on the page.
+import { CopilotKitCore } from "@copilotkit/core";
+import { z } from "zod";
+
+export const copilotkit = new CopilotKitCore({
+  tools: [
+    {
+      name: "searchOrders",
+      description: "Search the signed-in user's orders by status",
+      parameters: z.object({
+        status: z.enum(["open", "shipped", "delivered"]),
+      }),
+      handler: async ({ status }) => {
+        const orders = await searchOrders(status);
+        return JSON.stringify(orders);
+      },
+      webmcp: {
+        annotations: {
+          readOnlyHint: true,
+        },
+      },
+    },
+  ],
+});

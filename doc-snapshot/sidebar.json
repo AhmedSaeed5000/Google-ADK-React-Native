@@ -1,0 +1,191 @@
+{
+ "root": "react-native/google-adk",
+ "savedAt": "2026-12-02",
+ "pages": [
+  {
+   "url": "/react-native/google-adk",
+   "name": "Quickstart",
+   "group": "Search⌘K"
+  },
+  {
+   "url": "/react-native/google-adk/build-with-agents",
+   "name": "Build with agents",
+   "group": "Search⌘K"
+  },
+  {
+   "url": "/react-native/google-adk/intelligence/overview",
+   "name": "Intelligence",
+   "group": "Search⌘K"
+  },
+  {
+   "url": "/react-native/google-adk/frontend-tools",
+   "name": "Frontend Tools",
+   "group": "Basics > Chat"
+  },
+  {
+   "url": "/react-native/google-adk/generative-ui",
+   "name": "Overview",
+   "group": "Generative UI"
+  },
+  {
+   "url": "/react-native/google-adk/webmcp",
+   "name": "WebMCP",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/react-native/google-adk/multi-agent/subagents",
+   "name": "Sub-agents",
+   "group": "Agent capabilities > Agent Development Kit (ADK)"
+  },
+  {
+   "url": "/react-native/google-adk/telemetry",
+   "name": "Open-source telemetry",
+   "group": "Other > Troubleshooting"
+  },
+  {
+   "url": "/react-native/google-adk/community-frameworks",
+   "name": "Community frameworks",
+   "group": "Other > Troubleshooting"
+  },
+  {
+   "url": "/react-native/google-adk/prebuilt-components",
+   "name": "Prebuilt Components",
+   "group": "Basics > Chat"
+  },
+  {
+   "url": "/react-native/google-adk/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/react-native/google-adk/custom-look-and-feel/markdown",
+   "name": "Markdown Rendering",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/react-native/google-adk/custom-look-and-feel/headless-ui",
+   "name": "Headless UI",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/react-native/google-adk/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/google-adk/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/google-adk/generative-ui/state-rendering",
+   "name": "State Rendering",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/google-adk/shared-state",
+   "name": "Shared State",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/react-native/google-adk/shared-state/rendering-in-app",
+   "name": "Render agent state in your app",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/react-native/google-adk/shared-state/streaming",
+   "name": "State Streaming",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/react-native/google-adk/shared-state/agent-readonly",
+   "name": "Agent Read-Only Context",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/react-native/google-adk/human-in-the-loop",
+   "name": "HITL Overview",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/react-native/google-adk/human-in-the-loop/useInterrupt",
+   "name": "Pausing the Agent for Input",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/react-native/google-adk/human-in-the-loop/governed-actions",
+   "name": "Governed Action Approval UI",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/react-native/google-adk/agent-app-context",
+   "name": "Readables",
+   "group": "Agent capabilities > Agent Development Kit (ADK)"
+  },
+  {
+   "url": "/react-native/google-adk/deploy-langsmith",
+   "name": "LangSmith Platform",
+   "group": "Agent capabilities > Agent Development Kit (ADK)"
+  },
+  {
+   "url": "/react-native/google-adk/threads-import",
+   "name": "Add to Existing Threads",
+   "group": "Agent capabilities > AG-UI Streams"
+  },
+  {
+   "url": "/react-native/google-adk/inspector",
+   "name": "Inspector",
+   "group": "Backend > Debugging"
+  },
+  {
+   "url": "/react-native/google-adk/vs-code-extension",
+   "name": "VS Code Extension",
+   "group": "Backend > Debugging"
+  },
+  {
+   "url": "/react-native/google-adk/backend/copilot-runtime",
+   "name": "Copilot Runtime",
+   "group": "Backend > Runtime"
+  },
+  {
+   "url": "/react-native/google-adk/backend/runtime-endpoints",
+   "name": "Runtime HTTP endpoints",
+   "group": "Backend > Runtime"
+  },
+  {
+   "url": "/react-native/google-adk/backend/custom-agent",
+   "name": "Use any model router",
+   "group": "Backend > Runtime"
+  },
+  {
+   "url": "/react-native/google-adk/backend/custom-ag-ui-agent",
+   "name": "Write your own AG-UI agent",
+   "group": "Backend > Runtime"
+  },
+  {
+   "url": "/react-native/google-adk/backend/agent-runner",
+   "name": "AgentRunner and persistence",
+   "group": "Backend > Runtime"
+  },
+  {
+   "url": "/react-native/google-adk/backend/message-history",
+   "name": "Message history",
+   "group": "Backend > Runtime"
+  },
+  {
+   "url": "/react-native/google-adk/backend/self-managed-agents",
+   "name": "Self-managed agents",
+   "group": "Backend > Runtime"
+  },
+  {
+   "url": "/react-native/google-adk/backend/ag-ui",
+   "name": "Connect AG-UI agents",
+   "group": "Backend > Runtime"
+  },
+  {
+   "url": "/react-native/google-adk/runtime-server-adapter",
+   "name": "Deploy to any runtime",
+   "group": "Backend > Runtime"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "quickstart": { "prompt": "Say hello in one short sentence", "tap": "Send" },
+ "prebuilt-components": { "prompt": "What can you do? Answer in one sentence.", "tap": "↑" },
+ "markdown": { "prompt": "Reply with a heading, a bulleted list of three fruits and one bold word", "tap": "Send" },
+ "headless-ui": { "prompt": "What can you help me with? Answer in two sentences.", "tap": "Send" },
+ "multimodal": {
+  "prompt": "What is in this image?", "tap": "Send", "hideKeyboardBeforeSend": true,
+  "before": [
+   { "waitfor": "Attach", "timeout": 90 }, { "wait": 3 }, { "tap": "Attach" },
+   { "waitfor": "attach-sample.png", "timeout": 20 }, { "tap": "attach-sample.png" }, { "wait": 20 },
+   { "tap": "Dismiss", "timeout": 3 }, { "wait": 3 }
+  ]
+ },
+ "frontend-tools": { "prompt": "Show only open tasks", "tap": "↑", "expect": "Current filter: open" },
+ "tool-based": { "prompt": "Show me a bar chart of quarterly sales", "tap": "↑" },
+ "tool-rendering": { "prompt": "What is the weather in San Francisco?", "tap": "↑", "expect": "°" },
+ "state-rendering": { "prompt": "Write a short report on electric cars", "tap": "↑", "settle": 20, "timeout": 180 },
+ "shared-state": { "prompt": "Remember that I love hiking", "tap": "↑", "expect": "• " },
+ "rendering-in-app": {
+  "prompt": "Add a task called Write the launch post", "tap": "↑", "input": "last", "hideKeyboardBeforeSend": true, "expect": "Write the launch post",
+  "before": [
+   { "waitfor": "Ask the assistant", "timeout": 90 }, { "wait": 5 }, { "tap": "Ask the assistant" },
+   { "waitfor": "How can I help?", "timeout": 45 }, { "wait": 3 }, { "revealInput": 5 }, { "wait": 2 }
+  ]
+ },
+ "state-streaming": { "prompt": "Write a short poem about the sea", "tap": "↑", "settle": 15 },
+ "agent-readonly": { "prompt": "What is my name?", "tap": "↑", "expect": "Alex" },
+ "human-in-the-loop": {
+  "prompt": "Book a meeting with Alex about the launch.", "tap": "↑", "expect": "Done:",
+  "then": [ { "waitfor": "Tue 9 AM", "timeout": 60 }, { "wait": 4 }, { "hideKeyboard": true }, { "tap": "Tue 9 AM" }, { "wait": 30 } ]
+ },
+ "use-interrupt": { "prompt": "Book a meeting with Alex about the launch.", "tap": "↑", "settle": 20 },
+ "governed-actions": {
+  "prompt": "Send an email to alex at example.com saying the launch is Friday. Ask for my approval first.", "tap": "↑",
+  "then": [
+   { "waitfor": "User approval required", "timeout": 90 }, { "wait": 4 }, { "hideKeyboard": true },
+   { "swipe": [0.5, 0.7, 0.5, 0.3] }, { "wait": 2 }, { "waitfor": "REJECT", "timeout": 20 }, { "tap": "REJECT" }, { "wait": 30 }
+  ]
+ },
+ "agent-app-context": { "prompt": "Who are my colleagues?", "tap": "↑" },
+ "subagents": { "prompt": "Write a short paragraph about solar energy", "tap": "↑", "hideKeyboardBeforeSend": true, "settle": 40, "timeout": 300 },
+ "programmatic-control": { "noInput": true, "tap": "Run agent", "settle": 15 }
+}

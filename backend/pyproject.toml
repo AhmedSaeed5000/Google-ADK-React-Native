@@ -1,0 +1,14 @@
+[project]
+name = "agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+# Doc: pip install ag-ui-adk (every guide page's "Install the ADK + AG-UI bridge"); the pages import
+# google.adk (LlmAgent, ToolContext) and google.genai (Sub-agents).
+# ADDED: fastapi + uvicorn serve the agents (agent_server.py); no React Native page shows a server.
+dependencies = [
+    "ag-ui-adk",
+    "google-adk",
+    "fastapi",
+    "uvicorn",
+    "litellm",  # CHANGED: no Google key; the ADK agents run on OpenAI via LiteLlm
+]

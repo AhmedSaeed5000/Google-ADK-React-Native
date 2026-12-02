@@ -1,0 +1,136 @@
+{
+ "root": "react-native/google-adk",
+ "savedAt": "2026-12-02",
+ "pages": {
+  "/react-native/google-adk": [
+   "/react-native/google-adk/backend/copilot-runtime",
+   "/react-native/google-adk/build-with-agents",
+   "/react-native/google-adk/cli",
+   "/react-native/google-adk/inspector"
+  ],
+  "/react-native/google-adk/generative-ui": [
+   "/react-native/google-adk/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk/generative-ui/state-rendering",
+   "/react-native/google-adk/generative-ui/tool-based",
+   "/react-native/google-adk/generative-ui/tool-rendering",
+   "/react-native/google-adk/human-in-the-loop"
+  ],
+  "/react-native/google-adk/webmcp": [
+   "/react-native/google-adk/frontend-tools"
+  ],
+  "/react-native/google-adk/build-with-agents": [],
+  "/react-native/google-adk/frontend-tools": [
+   "/react-native/google-adk/generative-ui/tool-based",
+   "/react-native/google-adk/generative-ui/tool-rendering",
+   "/react-native/google-adk/human-in-the-loop",
+   "/react-native/google-adk/quickstart"
+  ],
+  "/react-native/google-adk/multi-agent/subagents": [
+   "/react-native/google-adk/shared-state",
+   "/react-native/google-adk/shared-state/streaming"
+  ],
+  "/react-native/google-adk/telemetry": [],
+  "/react-native/google-adk/community-frameworks": [],
+  "/react-native/google-adk/prebuilt-components": [
+   "/react-native/google-adk/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk/human-in-the-loop/useInterrupt",
+   "/react-native/google-adk/multimodal-attachments",
+   "/react-native/google-adk/quickstart"
+  ],
+  "/react-native/google-adk/custom-look-and-feel/markdown": [
+   "/react-native/google-adk/generative-ui/tool-rendering",
+   "/react-native/google-adk/quickstart"
+  ],
+  "/react-native/google-adk/multimodal-attachments": [],
+  "/react-native/google-adk/custom-look-and-feel/headless-ui": [
+   "/react-native/google-adk/custom-look-and-feel/markdown",
+   "/react-native/google-adk/generative-ui/tool-rendering",
+   "/react-native/google-adk/prebuilt-components",
+   "/react-native/google-adk/programmatic-control",
+   "/react-native/google-adk/quickstart"
+  ],
+  "/react-native/google-adk/generative-ui/tool-based": [
+   "/react-native/google-adk/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk/generative-ui/tool-rendering",
+   "/react-native/google-adk/human-in-the-loop"
+  ],
+  "/react-native/google-adk/generative-ui/state-rendering": [
+   "/react-native/google-adk/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk/shared-state",
+   "/react-native/google-adk/shared-state/streaming"
+  ],
+  "/react-native/google-adk/generative-ui/tool-rendering": [
+   "/react-native/google-adk/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk/frontend-tools"
+  ],
+  "/react-native/google-adk/shared-state/rendering-in-app": [
+   "/react-native/google-adk/shared-state",
+   "/react-native/google-adk/shared-state/agent-readonly",
+   "/react-native/google-adk/shared-state/streaming"
+  ],
+  "/react-native/google-adk/shared-state/streaming": [
+   "/react-native/google-adk/shared-state"
+  ],
+  "/react-native/google-adk/shared-state": [
+   "/react-native/google-adk/programmatic-control",
+   "/react-native/google-adk/shared-state/agent-readonly",
+   "/react-native/google-adk/shared-state/rendering-in-app",
+   "/react-native/google-adk/shared-state/streaming"
+  ],
+  "/react-native/google-adk/shared-state/agent-readonly": [
+   "/react-native/google-adk/shared-state",
+   "/react-native/google-adk/shared-state/streaming"
+  ],
+  "/react-native/google-adk/human-in-the-loop/useInterrupt": [
+   "/react-native/google-adk/human-in-the-loop"
+  ],
+  "/react-native/google-adk/human-in-the-loop": [
+   "/react-native/google-adk/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/google-adk/threads-import": [
+   "/react-native/google-adk/intelligence/quickstart",
+   "/react-native/google-adk/intelligence/threads-explained"
+  ],
+  "/react-native/google-adk/agent-app-context": [],
+  "/react-native/google-adk/human-in-the-loop/governed-actions": [
+   "/react-native/google-adk/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk/frontend-tools",
+   "/react-native/google-adk/human-in-the-loop",
+   "/react-native/google-adk/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/google-adk/inspector": [
+   "/react-native/google-adk/AG-UI-Streams",
+   "/react-native/google-adk/agent-config",
+   "/react-native/google-adk/agentic-protocols/ag-ui",
+   "/react-native/google-adk/backend/copilot-runtime",
+   "/react-native/google-adk/backend/runtime-endpoints",
+   "/react-native/google-adk/frontend-tools",
+   "/react-native/google-adk/intelligence/overview",
+   "/react-native/google-adk/intelligence/quickstart",
+   "/react-native/google-adk/learning",
+   "/react-native/google-adk/quickstart",
+   "/react-native/google-adk/shared-state",
+   "/react-native/google-adk/shared-state/agent-readonly",
+   "/react-native/google-adk/troubleshooting/debug-mode",
+   "/react-native/google-adk/vs-code-extension"
+  ],
+  "/react-native/google-adk/vs-code-extension": [
+   "/react-native/google-adk/troubleshooting/event-inspector"
+  ],
+  "/react-native/google-adk/programmatic-control": [
+   "/react-native/google-adk/custom-look-and-feel/headless-ui",
+   "/react-native/google-adk/frontend-tools",
+   "/react-native/google-adk/human-in-the-loop"
+  ],
+  "/react-native/google-adk/runtime-server-adapter": [
+   "/react-native/google-adk/intelligence/quickstart"
+  ],
+  "/react-native/google-adk/quickstart": [
+   "/react-native/google-adk/backend/copilot-runtime",
+   "/react-native/google-adk/build-with-agents",
+   "/react-native/google-adk/cli",
+   "/react-native/google-adk/inspector"
+  ]
+ }
+}
